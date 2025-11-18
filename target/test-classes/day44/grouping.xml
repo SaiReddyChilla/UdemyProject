@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="groupingsuite">
+	
+	<test name="groupingtests">
+		
+		<groups>
+			<run>
+				<include name="functional"/> 
+				<!--<exclude name="functional"/> -->
+			</run>
+		</groups>
+		
+		
+		<classes>
+			<class name="day44.LoginTests"/>
+			<class name="day44.SignupTests"/>
+			<class name="day44.PaymentTests"/>
+		</classes>
+	
+	
+	</test>
+	
+</suite>
